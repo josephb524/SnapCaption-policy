@@ -1,106 +1,184 @@
-# PRIVACY POLICY
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapCaption — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #fafafc; --surface: #fff; --text: #14121f; --muted: #5b5870;
+    --accent: #4f46e5; --line: #e6e4ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0b12; --surface: #16161f; --text: #f2f1f7; --muted: #a6a3b8;
+      --accent: #818cf8; --line: #26243a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+    background: var(--bg); color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -0.02em; }
+  h2 {
+    font-size: 1.2rem; margin: 2.75rem 0 .75rem; letter-spacing: -0.01em;
+    padding-top: 1.5rem; border-top: 1px solid var(--line);
+  }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .4rem; }
+  .updated { color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
+  .lede {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 1.1rem 1.25rem; margin: 0 0 1rem;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  code {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 5px; padding: .1em .4em; font-size: .9em;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .wrap { overflow-x: auto; }
+  footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
 
-**Last updated January 10, 2026**
+<h1>SnapCaption Privacy Policy</h1>
+<p class="updated">Last updated 15 August 2026</p>
 
-This privacy notice for SnapCaption ("**we**," "**us**," or "**our**"), describes how and why we might collect, store, use, and/or share ("**process**") your information when you use our services ("**Services**"), such as when you download and use our mobile application (SnapCaption).
+<div class="lede">
+  <p><strong>The short version.</strong> SnapCaption sends a copy of the photo you choose to an AI service to write captions for it. That copy is stripped of location and other metadata first, and it isn't kept afterwards. There are no accounts, no analytics, no advertising, and nothing is sold or shared for marketing. Your captions stay on your device and, if you leave iCloud Backup on, in your own iCloud account.</p>
+</div>
 
-**Questions or concerns?** Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at eltercerelias3@hotmail.com.
+<p>This policy explains what SnapCaption ("we", "us") does with your information. It applies to the SnapCaption iOS app. If you disagree with it, please don't use the app. Questions: <a href="mailto:eltercerelias3@hotmail.com">eltercerelias3@hotmail.com</a>.</p>
 
-## SUMMARY OF KEY POINTS
+<h2>1. Photos and AI processing</h2>
 
-**Do we process any sensitive personal information?** We do not process sensitive personal information.
+<p>This is the most important section, so it comes first.</p>
 
-**Do we receive any information from third parties?** We do not receive any information from third parties.
+<p>When you tap <strong>Generate</strong>, the app:</p>
+<ul>
+  <li>Makes a <strong>reduced-size copy</strong> of the photo (long edge capped at about 1024 pixels, re-encoded as JPEG).</li>
+  <li><strong>Strips the metadata.</strong> Re-encoding discards EXIF data, which includes GPS location, camera model, and the original timestamp. That information never leaves your device.</li>
+  <li>Sends that copy over an encrypted connection to our server, which forwards it to <strong>Fireworks AI</strong> — a third-party AI provider — to be analysed.</li>
+  <li>Receives caption suggestions and hashtags back, and shows them to you.</li>
+</ul>
 
-**How do we process your information?** We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so.
+<p>About that copy:</p>
+<ul>
+  <li>We do <strong>not</strong> save it. It is held in memory only for as long as the request takes, and is never written to our database or our logs.</li>
+  <li>Fireworks AI processes it to produce captions. Under our arrangement it is not retained after the response and is not used to train models.</li>
+  <li>Your <strong>original photo</strong> never leaves your device. Only the reduced, metadata-stripped copy is transmitted.</li>
+</ul>
 
-**In what situations and with which parties do we share personal information?** We do not share information with any third parties except for essential service delivery (AI processing).
+<h3>Your permission is required</h3>
+<p>The app asks for your explicit permission before it sends any photo for analysis, and it will not generate captions until you grant it. You can withdraw that permission at any time in <strong>Settings › Privacy › AI Processing</strong> inside the app. Withdrawing it stops caption generation; it does not delete captions you've already made.</p>
 
-**How do we keep your information safe?** We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure.
+<h3>Please note</h3>
+<p>You choose which photo to submit. A photo can contain anything — faces, documents, private surroundings, information about other people. We don't seek out sensitive information, but we can't control what a submitted image contains. <strong>Only submit photos you're comfortable sending to an AI service for analysis.</strong> Please don't submit photos of other people without their agreement.</p>
 
-## TABLE OF CONTENTS
+<h2>2. What else we collect</h2>
 
-1. [WHAT INFORMATION DO WE COLLECT?](#1-what-information-do-we-collect)
-2. [HOW DO WE PROCESS YOUR INFORMATION?](#2-how-do-we-process-your-information)
-3. [WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?](#3-when-and-with-whom-do-we-share-your-personal-information)
-4. [WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?](#4-what-is-our-stance-on-third-party-websites)
-5. [HOW LONG DO WE KEEP YOUR INFORMATION?](#5-how-long-do-we-keep-your-information)
-6. [HOW DO WE KEEP YOUR INFORMATION SAFE?](#6-how-do-we-keep-your-information-safe)
-7. [DO WE COLLECT INFORMATION FROM MINORS?](#7-do-do-we-collect-information-from-minors)
-8. [WHAT ARE YOUR PRIVACY RIGHTS?](#8-what-are-your-privacy-rights)
-9. [CONTROLS FOR DO-NOT-TRACK FEATURES](#9-controls-for-do-not-track-features)
-10. [DO WE MAKE UPDATES TO THIS NOTICE?](#10-do-we-make-updates-to-this-notice)
-11. [HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#11-how-can-you-contact-us-about-this-notice)
+<div class="wrap">
+<table>
+  <tr><th>What</th><th>Why</th><th>Where it goes</th></tr>
+  <tr>
+    <td><strong>Installation identifier</strong> — a random ID generated on your device, not linked to you</td>
+    <td>To count your free captions and stop the free allowance being reset by reinstalling</td>
+    <td>Stored on our server (Cloudflare) alongside a usage count. Kept on your device in the iOS Keychain.</td>
+  </tr>
+  <tr>
+    <td><strong>Apple DeviceCheck token</strong></td>
+    <td>Lets Apple confirm the request comes from a genuine device, to prevent abuse</td>
+    <td>Sent to Apple. Apple stores a single flag against your device recording that the free allowance was used.</td>
+  </tr>
+  <tr>
+    <td><strong>Subscription receipt</strong> — an Apple-signed transaction</td>
+    <td>To confirm you have an active subscription and apply fair-use limits</td>
+    <td>Verified by our server; the transaction identifier is used as a rate-limit key.</td>
+  </tr>
+  <tr>
+    <td><strong>Technical request data</strong> — IP address, approximate timing</td>
+    <td>Ordinary web-server operation, security, and abuse prevention</td>
+    <td>Handled by Cloudflare as part of serving the request.</td>
+  </tr>
+</table>
+</div>
 
-## 1. WHAT INFORMATION DO WE COLLECT?
+<p>None of these identify you personally. We don't ask for your name, email address, phone number, or Apple ID, and we have no way to connect an installation identifier to a real person.</p>
 
-**Personal information you disclose to us**
+<p><strong>We do not use analytics, tracking, or advertising SDKs.</strong> We do not build profiles, and we do not track you across other apps or websites.</p>
 
-**In Short:** We collect personal information that you provide to us.
+<h2>3. Your captions and history</h2>
 
-We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the Services, or otherwise when you contact us.
+<p>Captions you generate are saved on your device so you can find them again in the Library tab. Each entry stores the caption text, the hashtags, which platform and tone you chose, and a small thumbnail of the photo. <strong>Thumbnails never leave your device.</strong></p>
 
-**Information automatically collected**
+<p>If <strong>iCloud Backup</strong> is switched on in the app (it is on by default), the caption <em>text</em>, hashtags, and your platform and tone preferences are copied to your own iCloud account so they appear on your other devices. Two things to be clear about:</p>
+<ul>
+  <li>That data goes to <strong>your</strong> iCloud account, governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We cannot see it or access it.</li>
+  <li><strong>Photos and thumbnails are never synced</strong> — they stay on the device that created them.</li>
+</ul>
+<p>You can turn iCloud Backup off at any time in the app's Settings.</p>
 
-**In Short:** Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our Services.
+<h2>4. Who else is involved</h2>
 
-We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information.
+<p>We use a small number of service providers. We don't sell your information, and we don't share it for anyone else's marketing.</p>
+<ul>
+  <li><strong>Fireworks AI</strong> — analyses submitted photos to generate captions.</li>
+  <li><strong>Cloudflare</strong> — runs the server that handles requests and stores the usage counters described above.</li>
+  <li><strong>Apple</strong> — handles subscription purchases, device verification (DeviceCheck), and iCloud storage.</li>
+</ul>
+<p>These providers are based in the United States, so information sent to them is processed there. If we're ever involved in a merger, acquisition, or sale of assets, information may transfer as part of that; we'd update this policy if so. We may also disclose information where the law requires it.</p>
 
-## 2. HOW DO WE PROCESS YOUR INFORMATION?
+<h2>5. How long things are kept</h2>
+<ul>
+  <li><strong>Submitted photos:</strong> not retained. Held only for the duration of the request.</li>
+  <li><strong>Captions and history:</strong> kept until you delete them or remove the app. Free accounts keep the most recent 20 generations; subscribers keep 500. Items you've saved or pinned are never removed automatically.</li>
+  <li><strong>Free-usage counter:</strong> kept indefinitely, tied to the installation identifier. This is deliberate — it's what stops the free allowance being reset by deleting and reinstalling the app. The same applies to the flag Apple stores via DeviceCheck.</li>
+  <li><strong>Subscriber rate-limit counters:</strong> automatically deleted after roughly two days.</li>
+</ul>
 
-**In Short:** We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law.
+<h2>6. Your choices and how to delete data</h2>
+<ul>
+  <li><strong>Withdraw AI permission:</strong> Settings › Privacy › AI Processing, inside the app.</li>
+  <li><strong>Delete individual captions:</strong> swipe on any entry in the Library tab.</li>
+  <li><strong>Stop iCloud syncing:</strong> turn off iCloud Backup in the app's Settings.</li>
+  <li><strong>Delete everything on the device:</strong> delete the app. This removes all local captions and thumbnails.</li>
+  <li><strong>Delete the iCloud copy:</strong> iOS Settings › your name › iCloud › Manage Account Storage.</li>
+  <li><strong>Manage or cancel a subscription:</strong> iOS Settings › your name › Subscriptions.</li>
+</ul>
+<p>Depending on where you live, you may have rights to access, correct, delete, or object to the processing of your personal information. Because we hold no information that identifies you, there is usually nothing for us to look up — but write to us at <a href="mailto:eltercerelias3@hotmail.com">eltercerelias3@hotmail.com</a> and we'll help. If you're in the EEA or UK and think we're handling your information unlawfully, you may complain to your national data protection authority.</p>
 
-We process your personal information for a variety of reasons, depending on how you interact with our Services, including:
-* **To deliver and facilitate delivery of services to the user.** We may process your information to provide you with the requested service (AI caption generation).
-* **To save or protect an individual's vital interest.** We may process your information when necessary to save or protect an individual’s vital interest, such as to prevent harm.
+<p>SnapCaption has no user accounts, so there is no account to close.</p>
 
-## 3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
+<h2>7. Children</h2>
+<p>SnapCaption is not directed at children and we do not knowingly collect information from anyone under 18. By using the app you confirm you are at least 18, or that you are a parent or guardian consenting on behalf of a minor in your care. If you believe a child has submitted information to us, contact us and we will delete what we can.</p>
 
-**In Short:** We may share information in specific situations described in this section and/or with the following third parties.
+<h2>8. Security</h2>
+<p>All communication between the app and our server uses encrypted connections (HTTPS). The installation identifier is stored in the iOS Keychain. We keep the amount of information we hold deliberately small, which is the most effective protection available. That said, no method of transmission or storage is completely secure, and we can't guarantee absolute security.</p>
 
-We may need to share your personal information in the following situations:
-* **Business Transfers.** We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+<h2>9. Do Not Track</h2>
+<p>We don't track you, so there is nothing for a Do Not Track signal to switch off.</p>
 
-## 4. WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy. The date at the top always reflects the current version. If we make a material change to how photos are handled — for example changing AI provider — the app will ask for your permission again before sending any further photos.</p>
 
-**In Short:** We are not responsible for the safety of any information that you share with third parties that we may link to or who advertise on our Services, but are not affiliated with, our Services.
+<h2>11. Contact</h2>
+<p>Questions, requests, or complaints: <a href="mailto:eltercerelias3@hotmail.com">eltercerelias3@hotmail.com</a>.</p>
 
-The Services may link to third-party websites, online services, or mobile applications and/or contain advertisements from third parties that are not affiliated with us and which may link to other websites, services, or applications. Accordingly, we do not make any guarantee regarding any such third parties, and we will not be liable for any loss or damage caused by the use of such third-party websites, services, or applications.
+<footer>
+  SnapCaption — Privacy Policy, version 2, 15 August 2026.
+</footer>
 
-## 5. HOW LONG DO WE KEEP YOUR INFORMATION?
-
-**In Short:** We keep your information for as long as necessary to fulfill the purposes outlined in this privacy notice unless otherwise required by law.
-
-Your generated content and settings are stored locally on your device and are maintained until you choose to delete them or remove the application.
-
-## 6. HOW DO WE KEEP YOUR INFORMATION SAFE?
-
-**In Short:** We aim to protect your personal information through a system of organizational and technical security measures.
-
-We have implemented appropriate and reasonable technical and organizational security measures designed to protect the security of any personal information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure.
-
-## 7. DO WE COLLECT INFORMATION FROM MINORS?
-
-**In Short:** We do not knowingly collect data from or market to children under 18 years of age.
-
-By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records.
-
-## 8. WHAT ARE YOUR PRIVACY RIGHTS?
-
-**In Short:** You may review, change, or terminate your account at any time.
-
-If you are located in the EEA or UK and you believe we are unlawfully processing your personal information, you also have the right to complain to your Member State data protection authority or UK data protection authority.
-
-## 9. CONTROLS FOR DO-NOT-TRACK FEATURES
-
-Most web browsers and some mobile operating systems and mobile applications include a Do-Not-Track ("DNT") feature or setting you can activate to signal your privacy preference not to have data about your online browsing activities monitored and collected. At this stage no uniform technology standard for recognizing and implementing DNT signals has been finalized. As such, we do not currently respond to DNT browser signals or any other mechanism that automatically communicates your choice not to be tracked online.
-
-## 10. DO WE MAKE UPDATES TO THIS NOTICE?
-
-**In Short:** Yes, we will update this notice as necessary to stay compliant with relevant laws.
-
-We may update this privacy notice from time to time. The updated version will be indicated by an updated "Revised" date and the updated version will be effective as soon as it is accessible.
-
-## 11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
-
-If you have questions or comments about this notice, you may email us at eltercerelias3@hotmail.com.
+</main>
+</body>
+</html>
